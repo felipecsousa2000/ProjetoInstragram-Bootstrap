@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instagram Clone</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Ícones do Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-light bg-white border-bottom sticky-top">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h4 class="fw-bold">Instagram</h4>
+      <div>
+        <i class="bi bi-house-door-fill fs-4 mx-2"></i>
+        <i class="bi bi-chat fs-4 mx-2"></i>
+        <i class="bi bi-plus-square fs-4 mx-2"></i>
+        <i class="bi bi-heart fs-4 mx-2"></i>
+        <i class="bi bi-person-circle fs-4 mx-2"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Container principal -->
+  <div class="container mt-4">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <!-- Stories -->
+        <div class="d-flex justify-content-start overflow-auto mb-4">
+          <img src="https://picsum.photos/60?random=1" class="rounded-circle border border-2 border-danger me-2" alt="Story">
+          <img src="https://picsum.photos/60?random=2" class="rounded-circle border border-2 border-danger me-2" alt="Story">
+          <img src="https://picsum.photos/60?random=3" class="rounded-circle border border-2 border-danger me-2" alt="Story">
+          <img src="https://picsum.photos/60?random=4" class="rounded-circle border border-2 border-danger me-2" alt="Story">
+          <img src="https://picsum.photos/60?random=5" class="rounded-circle border border-2 border-danger me-2" alt="Story">
+        </div>
+
+        <!-- Post 1 -->
+        <div class="card mb-4">
+          <div class="card-header d-flex align-items-center">
+            <img src="https://picsum.photos/40?random=11" class="rounded-circle me-2" alt="Perfil">
+            <span class="fw-bold">usuario_1</span>
+          </div>
+          <img src="https://picsum.photos/600/400?random=10" class="card-img-top" alt="Post">
+          <div class="card-body">
+            <div class="mb-2">
+              <i class="bi bi-heart fs-5 me-2"></i>
+              <i class="bi bi-chat fs-5 me-2"></i>
+              <i class="bi bi-send fs-5"></i>
+            </div>
+            <p class="fw-bold mb-1">1.024 curtidas</p>
+            <p><span class="fw-bold">usuario_1</span> Aproveitando o dia!</p>
+            <small class="text-muted">Há 2 horas</small>
+          </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="card mb-4">
+          <div class="card-header d-flex align-items-center">
+            <img src="https://picsum.photos/40?random=12" class="rounded-circle me-2" alt="Perfil">
+            <span class="fw-bold">usuario_2</span>
+          </div>
+          <img src="https://picsum.photos/600/400?random=20" class="card-img-top" alt="Post">
+          <div class="card-body">
+            <div class="mb-2">
+              <i class="bi bi-heart fs-5 me-2"></i>
+              <i class="bi bi-chat fs-5 me-2"></i>
+              <i class="bi bi-send fs-5"></i>
+            </div>
+            <p class="fw-bold mb-1">876 curtidas</p>
+            <p><span class="fw-bold">usuario_2</span> Natureza é arte 🍃</p>
+            <small class="text-muted">Há 4 horas</small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="text-center text-secondary py-3">
+    <p class="mb-0">Clone educacional criado com Bootstrap 5 </p>
+  </footer>
+
+</body>
+</html>
